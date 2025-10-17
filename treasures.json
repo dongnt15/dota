@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "cosmic-2025-heroes-hoard",
+    "name": "Cosmic 2025 Heroes' Hoard",
+    "image": "cosmic_2025_heroes_hoard.png",
+    "rarity": "mythical",
+    "items": 17,
+    "release_date": "2025-09-16T00:00:00Z"
+  },
+  {
+    "slug": "spring-2025-heroes-hoard",
+    "name": "Spring 2025 Heroes' Hoard",
+    "image": "spring_2024_heroes_hoard.png",
+    "rarity": "mythical",
+    "items": 16,
+    "release_date": "2025-05-22T00:00:00Z"
+  },
+  {
+    "slug": "the-charms-of-the-snake",
+    "name": "The Charms of the Snake",
+    "image": "the_charms_of_the_snake.png",
+    "rarity": "mythical",
+    "items": 9,
+    "release_date": "2025-01-29T00:00:00Z"
+  },
+  {
+    "slug": "winter-2024-heroes-hoard",
+    "name": "Winter 2024 Heroes' Hoard",
+    "image": "winter_2024_heroes_hoard.png",
+    "rarity": "mythical",
+    "items": 17,
+    "release_date": "2024-12-19T00:00:00Z"
+  },
+  {
+    "slug": "crownfall-2024-collects-cache-ii",
+    "name": "Crownfall 2024 Collector's Cache II",
+    "image": "crownfall_2024_collect_s_cache_ii.png",
+    "rarity": "mythical",
+    "items": 16,
+    "release_date": "2024-10-01T00:00:00Z"
+  },
+  {
+    "slug": "crownfall-2024-collects-cache",
+    "name": "Crownfall 2024 Collector's Cache",
+    "image": "crownfall_2024_collect_s_cache.png",
+    "rarity": "mythical",
+    "items": 16,
+    "release_date": "2024-07-09T00:00:00Z"
+  },
+  {
+    "slug": "dead-reckoning-chest",
+    "name": "Dead Reckoning Chest",
+    "image": "dead_reckoning_chest.png",
+    "rarity": "mythical",
+    "items": 14,
+    "release_date": "2023-03-06T00:00:00Z"
+  },
+  {
+    "slug": "august-2023-collectors-cache",
+    "name": "August 2023 Collector's Cache",
+    "image": "august_2023_collector_s_cache.png",
+    "rarity": "mythical",
+    "items": 16,
+    "release_date": "2023-08-31T00:00:00Z"
+  },
+  {
+    "slug": "diretide-2022-collectors-cache-ii",
+    "name": "Diretide 2022 Collector's Cache II",
+    "image": "diretide_2022_collector_s_cache_ii.png",
+    "rarity": "immortal",
+    "items": 17,
+    "release_date": "2022-12-23T00:00:00Z"
+  },
+  {
+    "slug": "diretide-2022-collectors-cache",
+    "name": "Diretide 2022 Collector's Cache",
+    "image": "diretide_2022_collector_s_cache.png",
+    "rarity": "immortal",
+    "items": 18,
+    "release_date": "2022-11-23T00:00:00Z"
+  },
+  {
+    "slug": "aghanims-2021-collectors-cache",
+    "name": "Aghanim's 2021 Collector's Cache",
+    "image": "aghanim_s_2021_collector_s_cache.webp",
+    "rarity": "mythical",
+    "items": 17,
+    "release_date": "2022-01-18T00:00:00Z"
+  },
+  {
+    "slug": "nemestice-2021-collectors-cache",
+    "name": "Nemestice 2021 Collector's Cache",
+    "image": "nemestice_2021_collector_s_cache.webp",
+    "rarity": "mythical",
+    "items": 15,
+    "release_date": "2021-07-21T00:00:00Z"
+  },
+  {
+    "slug": "nemestice-2021-immortal-treasure",
+    "name": "Nemestice 2021 Immortal Treasure",
+    "image": "nemestice_2021_immortal_treasure.webp",
+    "rarity": "mythical",
+    "items": 9,
+    "release_date": "2021-06-24T00:00:00Z"
+  },
+  {
+    "slug": "the-international-2020-collectors-cache-ii",
+    "name": "The International 2020 Collector's Cache II",
+    "image": "the_international_2020_collector_s_cache_ii.webp",
+    "rarity": "mythical",
+    "items": 17,
+    "release_date": "2020-08-14T00:00:00Z"
+  },
+  {
+    "slug": "the-international-2020-collectors-cache",
+    "name": "The International 2020 Collector's Cache",
+    "image": "the_international_2020_collector_s_cache.webp",
+    "rarity": "mythical",
+    "items": 18,
+    "release_date": "2020-07-02T00:00:00Z"
+  },
+  {
+    "slug": "the-international-2019-collectors-cache-ii",
+    "name": "The International 2019 Collector's Cache II",
+    "image": "the_international_2019_collector_s_cache_ii.webp",
+    "rarity": "mythical",
+    "items": 16,
+    "release_date": "2019-07-12T00:00:00Z"
+  },
+  {
+    "slug": "the-international-2019-collectors-cache",
+    "name": "The International 2019 Collector's Cache",
+    "image": "the_international_2019_collector_s_cache.webp",
+    "rarity": "mythical",
+    "items": 18,
+    "release_date": "2019-06-07T00:00:00Z"
+  },
+  {
+    "slug": "the-international-2018-collectors-cache-ii",
+    "name": "The International 2018 Collector's Cache II",
+    "image": "the_international_2018_collector_s_cache_ii.webp",
+    "rarity": "mythical",
+    "items": 14,
+    "release_date": "2018-07-19T00:00:00Z"
+  },
+  {
+    "slug": "the-international-2018-collectors-cache",
+    "name": "The International 2018 Collector's Cache",
+    "image": "the_international_2018_collector_s_cache.webp",
+    "rarity": "mythical",
+    "items": 17,
+    "release_date": "2018-05-31T00:00:00Z"
+  },
+  {
+    "slug": "the-international-2017-collectors-cache",
+    "name": "The International 2017 Collector's Cache",
+    "image": "the_international_2017_collector_s_cache.webp",
+    "rarity": "mythical",
+    "items": 22,
+    "release_date": "2017-05-26T00:00:00Z"
+  },
+  {
+    "slug": "the-international-2016-collectors-cache",
+    "name": "The International 2016 Collector's Cache",
+    "image": "the_international_2016_collector_s_cache.webp",
+    "rarity": "mythical",
+    "items": 15,
+    "release_date": "2016-06-03T00:00:00Z"
+  },
+  {
+    "slug": "the-international-2015-collectors-cache",
+    "name": "The International 2015 Collector's Cache",
+    "image": "the_international_2015_collector_s_cache.webp",
+    "rarity": "mythical",
+    "items": 11,
+    "release_date": "2015-06-04T00:00:00Z"
+  },
+  {
+    "slug": "treasure-of-the-cryptic-beacon",
+    "name": "Treasure of the Cryptic Beacon",
+    "image": "treasure_of_the_cryptic_beacon.webp",
+    "rarity": "mythical",
+    "items": 6,
+    "release_date": "2015-02-27T00:00:00Z"
+  }
+]
